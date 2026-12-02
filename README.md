@@ -85,7 +85,32 @@ Interested parties and their requirements
  - Pair an easy objective with a hard one, so completion is never mistaken for effectiveness
  - Clause 6.3 is new in 2022: when the ISMS needs to change, change it in a planner manner
 
-# Support - Clause 7 - Resources, competence and awareness
+# Support - Clause 7
+
+## Resources, competence and awareness
 - Determining resources and not providing them is a nonconformity, not a plan
 - Competence must be demonstrable and retained as evidence - training is one option among several
 - Competence applies to those whose work affects security performance; awareness applies to everyone
+
+## Communication
+- Five questions: what, when, with whom, who communicates, and how
+- 'When' is a clock, not a sentiment - 1 hours, 24 hours, 72 hours, each tied to a trigger
+- Name one external voice, and make it someone other than the person fixing the incident
+
+## Documented information
+- Documented information covers documents and records - you update a document; an altered record isn't evidence
+- Required extent varies with size, complexity and competence - the standard says so explicitly
+- Control means availability, protection, version control, retention and disposition - external documents included
+
+# Clauses 8-10: Operation, Evaluation and Improvement
+## Operational planning and control
+- Clause 8 is short because the thinking happened in clause 6 - this is do it, and keep evidence
+- 'Confidence the process were carried out as planned' means evidence; an unrecorded process is hard to demonstrate
+- You can outsource the activity but never the requirement - externally provided process stay yours
+
+## Monitoring, measurement, analysis and evaluation (9.1)
+- Determine what to monitor, the methods, when, who, and when results are analyzed - five decisions named in the clause
+- 'Nothing bad happened' might be a working ISMS or might be luck; measurement is how you tell them apart
+- A good metric can get worse, measures an outcome, traces to a risk, and has an owner and a cadence
+
+## Internal audit and management review (9.2, 9.3)
