@@ -114,3 +114,12 @@ Interested parties and their requirements
 - A good metric can get worse, measures an outcome, traces to a risk, and has an owner and a cadence
 
 ## Internal audit and management review (9.2, 9.3)
+- You need an audit programme responsive to process importance and previous results, not a fixed annual sweep
+- Auditors need not be external, but most not audit their own work
+- The audit tests conformity to the standard and to your own requirements
+
+## Nonconformity, corrective action and improvement
+- Correction fixes the instance; corrective action removes the cause. Only the second stops recurrence
+- The clause requires you to evaluate whether cause analysis is needed - 'no' is legitimate if justified
+- Always ask whether similar nonconformities exist elsewhere - that turns one fix into a systematic improvement
+
