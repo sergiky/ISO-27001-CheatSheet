@@ -123,3 +123,28 @@ Interested parties and their requirements
 - The clause requires you to evaluate whether cause analysis is needed - 'no' is legitimate if justified
 - Always ask whether similar nonconformities exist elsewhere - that turns one fix into a systematic improvement
 
+# Annex A in Practice
+## 24.024 - How Annex A actually works - themes, attributes and the SoA link
+- Organizational 37 - People 8 - Physical 14 - Technological 34 - and only a third is technical
+- Annex A is reached from 6.1.3 as a completeness check; you never start from the list
+- Five attributes let you filter - control type splits into preventive, detective and corrective
+- From here, every control is an answer of a problem. The full 93 are in the workbook.
+
+## Organizational I - governance, assets and information
+- These controls prevent drift - information nobody is responsible for. None of the fixes is technical
+- Owners are individuals, not teams - an auditor will ask a named person what they own
+- Classification without labeling exists only in a document; the two go together or not at all
+
+## Organizational II - access, supplier and cloud
+- The dangerous account is usually legitimate - a leaver's or a supplier's. Identity lifecycle closes it
+- Access reviews need active confirmation; silence must not renew access, or the review is a threate
+- Cloud control 5.23 includes exit - how you get date out, and how you know it was deleted
+- Your check: which control puts security terms in a supplier contract, and which checks they're met?
+
+## Organizational III - incidents, continuity and compliance
+- 5.24 is the foundation - incident controls are written before the incident
+- Contain and preserve together; resetting the password cost them the evidence
+- 5.27 learning is a control, not a courtesy - it produced the MFA rollout
+- You check: is a reported suspicious email an event or an incident, and which control decides?
+
+## People controls - joiner, mover, leaver
