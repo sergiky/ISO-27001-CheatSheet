@@ -148,3 +148,24 @@ Interested parties and their requirements
 - You check: is a reported suspicious email an event or an incident, and which control decides?
 
 ## People controls - joiner, mover, leaver
+- The theme is the employment lifecycle, not remote working - 6.7 is one control of eight
+- Screening is proportionate to role, classification and risk; tearing beats one depth for everyone
+- The mover is the forgotten case - a role change must trigger a review, or access accumulates
+
+## Physical controls - the office and the cloud region
+- Physical access goes underneath every logical control at once, rather than defeating them one by one
+- Read the theme as layers: perimeter, entry, secure area, desk. Tailgating defeats entry - hence separate monitoring
+- The cloud narrows where some controls apply; you named offices are in scope regardless of where servers live
+
+## Technological I - Identity, endpoints, malware and backup
+- MFA defeats a stolen credential; periodic password rotation is not current guidance and would not have helped
+- Length over complexity, screen against breached lists, reset on suspicion rather than on a schedule
+- Logging and monitoring are separate controls - logs nobody reads give forensics with no detection
+
+## Technological II - Networks, development and change
+- Availability is a third of the triad - a change that downs a clinical system is a security event
+- Segmentation decides how far a mistake travels; good controls remove the option rather than relying on judgement
+- 8.32 does not forbid urgent change - it requires managed change, with an emergency path that still gets reviewed
+
+# Certification and Exam Preparation
+## The certificate journey - Stage 1, Stage 2, surveillance
