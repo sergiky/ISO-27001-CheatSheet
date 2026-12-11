@@ -169,3 +169,21 @@ Interested parties and their requirements
 
 # Certification and Exam Preparation
 ## The certificate journey - Stage 1, Stage 2, surveillance
+- Ready, stage 1, stage 2, decision, surveillance
+- Major blocks; minor needs a plan
+- Organizations certified; people qualified
+
+## Which foundation exam? Formats differ by scheme
+- Format, pace, pass mark, training rules
+- No single official exam
+- Vocabulary, structure, documents, order
+
+## How to answer clause-based exam question
+- Find the word that differ
+- Documented, sequence, definition
+- Distrust absolutes
+
+## Recap, your next 30 days, and where to go deeper
+- Clauses 4 to 10, in order
+- Thirty days, four steps
+- The resource pack and next courses
